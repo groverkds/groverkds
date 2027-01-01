@@ -1,35 +1,56 @@
-# Hi there, I'm Karandeep <img width="30px" src="https://media.tenor.com/images/3b388fe03da271d2674faf85eb7c3fcd/tenor.gif" />
+# Hi there, I'm Karandeep <img width="30px" src="https://media.tenor.com/images/3b388fe03da271d2674faf85eb7c3fcd/tenor.gif" alt="" />
 
-<img align="right" alt="GIF" height="160px" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" />
+### Fractional CAIO · AI Advisor · CEO @ [AtliQ Technologies](https://atliq.com) · AI PM Cohort Lead @ [Codebasics](https://codebasics.io) · Speaker
 
-## I'm an CEO of [AtliQ](https://atliq.com)
+Startups and SMEs bring us an AI idea. We work out what's worth building, then build it.
 
-- 💻 I’m currently working on Python (ML+DS Stack), VueJS, NodeJS and consulting for BI solutions.
-- 💪🏼 Goals: Keep building solutions that help businesses thrive better, learn more technologies and help people excel at it too.
-- ⚡ Fun fact: I write poems, cook a lot of Italian and Punjabi food and play a Ukulele.
+[Website](https://karandeepgrover.com) · [My Second Opinion (newsletter)](https://secondopinion.karandeepgrover.com) · [Book a call](https://cal.com/ksgrover)
 
 ---
 
-<img align="right" alt="GIF" height="170px" src="https://media.giphy.com/media/J5B1Y8QZnzXXbLQIBu/giphy.gif" />
+### What I do
 
-### Spotify Playing 🎧
+- 🧭 **Fractional CAIO & AI advisory:** AI strategy, use case selection, architecture and delivery for startups and SMEs. 55+ companies advised across BFSI, manufacturing, retail, D2C and pharma.
+- 🛠 **AI use cases, agents & delivery:** with my team at [AtliQ](https://atliq.com), from fraud detection and medical OCR to automated audits, with a human in the loop where it matters.
+- 💡 **Teaching teams to build AI products:** cohorts, webinars and talks that help engineers, PMs and leaders turn "we should use AI" into a roadmap someone can actually ship.
+
+### Teaching with Codebasics 🎓
+
+I'm the AI Product Management Cohort Lead at [Codebasics](https://codebasics.io) ([GitHub](https://github.com/codebasics)).
+
+- **[AI Product Manager Bootcamp](https://codebasics.io/waitlist/ai-product-manager-bootcamp):** I lead the live cohort for engineers, analysts, PMs and founders.
+- **[Corporate training](https://codebasics.io/corporate-training):** AI product training for teams, through Codebasics.
+
+### Experience
+
+| When | Role |
+| --- | --- |
+| 2026 – now | AI Product Management Cohort Lead, [Codebasics](https://codebasics.io) |
+| 2024 – now | Fractional CAIO & AI Advisor: ORCA Strategies (Fractional CAIO), Wellness Empowered, Yosubi and GetBundi |
+| 2022 – now | CEO, AtliQ Technologies |
+| 2019 – 2022 | Manager, AI & Software Products, AtliQ Technologies |
+| 2018 – 2019 | Software Engineer, AtliQ Technologies. Built an AI fraud and discrepancy detection product that saved one client about $1M in 18 months |
+
+### Speaking 🎤
+
+I speak about AI, business, startups and product thinking: 15+ in-person events, 50+ webinars and 3,000+ people in the room.
+
+- **AI to ROI**, AI & Data Fest 2025, Hyderabad ([watch the talk](https://youtu.be/x-3Mefy_iZ0?t=12043))
+- **Hype & Reality of AI**, keynote at AI Day 2026, Vadodara
+- **Building a Balanced AI Mindset**, AICTE Pre-Summit 2026, Parul University
+
+---
+
+### Off the clock 🔭
+
+- I founded an astronomy club at school in 2011, and these days I photograph the night sky and host stargazing nights around Vadodara. See [my astronomy site](https://space.karandeepgrover.com).
+- ⚡ Fun fact: I write poems, cook a lot of Italian and Punjabi food and play a Ukulele.
 
 [![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify)](https://open.spotify.com/user/31q7n3uxp2rdwko74eonerqtdwbe)
 
 ---
 
-### Reach out to me 📝
-
-[<img align="left" alt="groverkds | Twitter" height="30px" src="https://www.flaticon.com/svg/static/icons/svg/733/733579.svg" />][twitter]
-[<img align="left" alt="groverkds | LinkedIn" height="30px" src="https://www.flaticon.com/svg/static/icons/svg/733/733561.svg"/>][linkedin]
-[<img align="left" alt="groverkds | Instagram" height="30px" src="https://image.flaticon.com/icons/svg/733/733558.svg" />][instagram]
-[<img align="left" alt="groverkds | Spotify" height="30px" src="https://www.flaticon.com/svg/static/icons/svg/733/733573.svg" />][Spotify]
-
-<br />
-
----
-
-### Languages and Tools 🛠 
+### Languages and Tools 🛠
 
 ![Python](http://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=ffffff)
 ![Tensorflow](https://badges.aleen42.com/src/tensorflow.svg)
@@ -43,15 +64,8 @@
 ![GitHub](https://badges.aleen42.com/src/github.svg)
 ![VS Code](https://badges.aleen42.com/src/visual_studio_code.svg)
 
-<br/>
-
 ---
 
-### ⭐️ From [Groverkds](https://github.com/groverkds) ### 
+### Reach out to me 📝
 
----
-
-[twitter]: https://twitter.com/groverkds
-[instagram]: https://www.instagram.com/groverkds
-[linkedin]: https://www.linkedin.com/in/groverkds/
-[Spotify]: https://open.spotify.com/user/31q7n3uxp2rdwko74eonerqtdwbe
+[LinkedIn](https://www.linkedin.com/in/groverkds) · [X](https://x.com/groverkds) · [Instagram (AI)](https://www.instagram.com/groverkds.ai/) · [Instagram (astronomy)](https://www.instagram.com/groverkds.space/) · [Spotify](https://open.spotify.com/user/31q7n3uxp2rdwko74eonerqtdwbe)
