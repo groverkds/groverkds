@@ -46,12 +46,13 @@ I speak about AI, business, startups and product thinking: 15+ in-person events,
 - I founded an astronomy club at school in 2011, and these days I photograph the night sky and host stargazing nights around Vadodara. See [my astronomy site](https://space.karandeepgrover.com).
 - ⚡ Fun fact: I write poems, cook a lot of Italian and Punjabi food and play a Ukulele.
 
-[![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify)](https://open.spotify.com/user/31q7n3uxp2rdwko74eonerqtdwbe)
-
 ---
 
 ### Languages and Tools 🛠
 
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 ![Python](http://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=ffffff)
 ![Tensorflow](https://badges.aleen42.com/src/tensorflow.svg)
 ![Docker](https://badges.aleen42.com/src/docker.svg)
@@ -68,4 +69,4 @@ I speak about AI, business, startups and product thinking: 15+ in-person events,
 
 ### Reach out to me 📝
 
-[LinkedIn](https://www.linkedin.com/in/groverkds) · [X](https://x.com/groverkds) · [Instagram (AI)](https://www.instagram.com/groverkds.ai/) · [Instagram (astronomy)](https://www.instagram.com/groverkds.space/) · [Spotify](https://open.spotify.com/user/31q7n3uxp2rdwko74eonerqtdwbe)
+[LinkedIn](https://www.linkedin.com/in/groverkds) · [X](https://x.com/groverkds) · [Instagram (AI)](https://www.instagram.com/groverkds.ai/) · [Instagram (astronomy)](https://www.instagram.com/groverkds.space/)
