@@ -1,6 +1,6 @@
 # Hi there, I'm Karandeep <img width="30px" src="https://media.tenor.com/images/3b388fe03da271d2674faf85eb7c3fcd/tenor.gif" alt="" />
 
-### Fractional CAIO · AI Advisor · CEO @ [AtliQ Technologies](https://atliq.com) · Speaker
+### Fractional CAIO · AI Advisor · CEO @ [AtliQ Technologies](https://atliq.com) · AI PM Coach @ [Codebasics](https://codebasics.io) · Speaker
 
 Startups and SMEs bring us an AI idea. We work out what's worth building, then build it.
 
@@ -12,13 +12,20 @@ Startups and SMEs bring us an AI idea. We work out what's worth building, then b
 
 - 🧭 **Fractional CAIO & AI advisory:** AI strategy, use case selection, architecture and delivery for startups and SMEs. 55+ companies advised across BFSI, manufacturing, retail, D2C and pharma.
 - 🛠 **AI use cases, agents & delivery:** with my team at [AtliQ](https://atliq.com), from fraud detection and medical OCR to automated audits, with a human in the loop where it matters.
-- 🎓 **Teaching teams to build AI products:** I lead the live [AI Product Management cohort](https://codebasics.io/waitlist/ai-product-manager-bootcamp) at Codebasics.
+- 💡 **Teaching teams to build AI products:** cohorts, webinars and talks that help engineers, PMs and leaders turn "we should use AI" into a roadmap someone can actually ship.
+
+### Teaching with Codebasics 🎓
+
+I'm the AI Product Management Coach at [Codebasics](https://codebasics.io) ([GitHub](https://github.com/codebasics)).
+
+- **[AI Product Manager Bootcamp](https://codebasics.io/waitlist/ai-product-manager-bootcamp):** I lead the live cohort for engineers, analysts, PMs and founders.
+- **[Corporate training](https://codebasics.io/corporate-training):** AI product training for teams, through Codebasics.
 
 ### Experience
 
 | When | Role |
 | --- | --- |
-| 2026 – now | AI Product Management Coach, Codebasics |
+| 2026 – now | AI Product Management Coach, [Codebasics](https://codebasics.io) |
 | 2024 – now | Fractional CAIO & AI Advisor: ORCA Strategies (Fractional CAIO), Wellness Empowered, Yosubi and GetBundi |
 | 2022 – now | CEO, AtliQ Technologies |
 | 2019 – 2022 | Manager, AI & Software Products, AtliQ Technologies |
