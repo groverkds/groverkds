@@ -1,6 +1,6 @@
 # Hi there, I'm Karandeep <img width="30px" src="https://media.tenor.com/images/3b388fe03da271d2674faf85eb7c3fcd/tenor.gif" alt="" />
 
-### Fractional CAIO · AI Advisor · CEO @ [AtliQ Technologies](https://atliq.com) · AI PM Coach @ [Codebasics](https://codebasics.io) · Speaker
+### Fractional CAIO · AI Advisor · CEO @ [AtliQ Technologies](https://atliq.com) · AI PM Cohort Lead @ [Codebasics](https://codebasics.io) · Speaker
 
 Startups and SMEs bring us an AI idea. We work out what's worth building, then build it.
 
@@ -16,7 +16,7 @@ Startups and SMEs bring us an AI idea. We work out what's worth building, then b
 
 ### Teaching with Codebasics 🎓
 
-I'm the AI Product Management Coach at [Codebasics](https://codebasics.io) ([GitHub](https://github.com/codebasics)).
+I'm the AI Product Management Cohort Lead at [Codebasics](https://codebasics.io) ([GitHub](https://github.com/codebasics)).
 
 - **[AI Product Manager Bootcamp](https://codebasics.io/waitlist/ai-product-manager-bootcamp):** I lead the live cohort for engineers, analysts, PMs and founders.
 - **[Corporate training](https://codebasics.io/corporate-training):** AI product training for teams, through Codebasics.
@@ -25,7 +25,7 @@ I'm the AI Product Management Coach at [Codebasics](https://codebasics.io) ([Git
 
 | When | Role |
 | --- | --- |
-| 2026 – now | AI Product Management Coach, [Codebasics](https://codebasics.io) |
+| 2026 – now | AI Product Management Cohort Lead, [Codebasics](https://codebasics.io) |
 | 2024 – now | Fractional CAIO & AI Advisor: ORCA Strategies (Fractional CAIO), Wellness Empowered, Yosubi and GetBundi |
 | 2022 – now | CEO, AtliQ Technologies |
 | 2019 – 2022 | Manager, AI & Software Products, AtliQ Technologies |
