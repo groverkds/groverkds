@@ -27,7 +27,7 @@ I'm the AI Product Management Cohort Lead at [Codebasics](https://codebasics.io)
 | --- | --- |
 | 2026 – now | AI Product Management Cohort Lead, [Codebasics](https://codebasics.io) |
 | 2024 – now | Fractional CAIO & AI Advisor: ORCA Strategies (Fractional CAIO), Wellness Empowered, Yosubi and GetBundi |
-| 2022 – now | CEO, AtliQ Technologies |
+| 2022 – now | CEO, [AtliQ Technologies](https://atliq.com) |
 | 2019 – 2022 | Manager, AI & Software Products, AtliQ Technologies |
 | 2018 – 2019 | Software Engineer, AtliQ Technologies. Built an AI fraud and discrepancy detection product that saved one client about $1M in 18 months |
 
